@@ -1,0 +1,5 @@
+# evidencias sao bem-vindas; ignore apenas temporarios
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
